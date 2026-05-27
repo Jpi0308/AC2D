@@ -1,0 +1,43 @@
+
+&BHtoy_Input
+
+! Driver Paramters
+! *************************
+
+res_num	           = 1
+nvars              = 1
+every_0Dt  	   = 1
+every_1Dt  	   = 10
+
+! Grid Parameters
+! **************************
+
+xmin 		   =   0.0
+xmax 		   =   1.0
+ymin		   =   0.0
+ymax		   =   1.0
+Nxx 		   =   200
+Nyy 		   =   200
+
+! Evolution Parameters
+! **************************
+
+Ntt 		   = 20000
+courant 	   = 0.25
+
+! Wave Parameters
+!****************************
+
+amp                = 1.0
+r0                 = 0.5
+sigma              = 0.01
+
+gamma              = 0.01
+eps                = 0.01
+
+! Time Integrator
+!****************************
+! Rk2, RK3, Rk4, ICN
+
+integrator         = 'RK2'
+/
